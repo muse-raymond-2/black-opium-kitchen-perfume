@@ -13,7 +13,7 @@ Ingredients (grams):
 Total: 30.00 g; oils 4.50 g = 15% dilution.
 Steps:
 1. Weigh oils into a glass bottle: vanilla, coffee, jasmine, orange blossom, pear, pink pepper, patchouli, cedar.
-2. Add alcohol slowly, swirl until clear. Cap tightly.
+2. Add alcohol slowly, swirl until clear. Cap tightly and label with the date.
 3. Macerate 2-4 weeks in a dark, cool place; shake gently once daily for first week, then weekly.
 4. Optional: chill 24h and filter through coffee filter into spray bottle.
 Safety: Patch test a drop inside elbow, wait 24h; stop if redness/itch. Do not ingest; avoid eyes, broken skin, children/pets. Flammable: keep from flame/heat. Use cosmetic-grade oils; if irritation occurs, discontinue.`;
